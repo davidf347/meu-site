@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #1e1e1e;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: serif;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 380px;
+  background: #2f2f2f;
+  border-radius: 24px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Capa */
+.capa {
+  height: 220px;
+  background-image: url("../imagens/folhagem_fundo.jpg"); /* IMAGEM DE FUNDO */
+  background-size: cover;
+  background-position: center;
+}
+
+/* Foto de perfil */
+.perfil {
+  position: absolute;
+  top: 160px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.perfil img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 4px solid #2f2f2f;
+}
+
+/* Conteúdo */
+.content {
+  padding: 50px 20px 24px;
+  text-align: center;
+  font-family: Arial;
+}
+
+.content h2 {
+  color: #4a6b3d;
+  font-size: 28px;
+  margin-bottom: 22px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  
+}
+
+.content p {
+  color: #cfcfcf;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+/* Botões */
+.link {
+  width: 100%;
+  background: #d9d9d9;
+  color: #000;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.link img {
+  width: 20px;
+  height: 20px;
+}
+
+.link:hover {
+  transform: scale(1.03);
+  background: #cfcfcf;
+}
+
+/* Redes sociais */
+.social {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+}
+
+.social img {
+  width: 28px;
+  height: 28px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.social img:hover {
+  opacity: 1;
+}
+
+/* Responsivo extra */
+@media (max-width: 360px) {
+  .content h1 {
+    font-size: 24px;
+  }
+
+.link {
+    font-size: 14px;
+  }
+}
+
+/* FOOTER - rodapé */
+
+a.link button:hover, a.link-footer:hover{
+    transform: scale(1.05);
+}
+
+footer a.link-footer{
+   color: #6F8E6D;
+   width: 40px;
+   display: inline-block;
+   font-size: 2.0em;
+   line-height: 70px;
+   margin: 0 10px;
+   transition: .2s;
+}
